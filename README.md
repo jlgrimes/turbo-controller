@@ -27,7 +27,7 @@ pip install -r requirements.txt
 
 **Option 1: Use the launcher script (recommended):**
 ```bash
-./run.sh
+./turbo_attack.sh
 ```
 
 **Option 2: Activate the virtual environment manually:**
@@ -71,7 +71,7 @@ python turbo_controller.py
    - Press L+R on any connected controller
 3. Check Bluetooth adapter: `bluetoothctl list`
 4. Restart Bluetooth: `sudo systemctl restart bluetooth`
-5. Try running with sudo: `sudo ./run.sh`
+5. Try running with sudo: `sudo ./turbo_attack.sh`
 
 **For Switch 2 (If controller doesn't appear):**
 1. **Try a USB Bluetooth dongle** - Some users report this works better (e.g., TP-Link UB500)
